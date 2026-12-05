@@ -79,3 +79,11 @@ Playground Series/Season 6/Episode 11 - Predicting Credit Card Fraud/submissions
 Playground Series/Season 6/Episode 11 - Predicting Credit Card Fraud/models/*
 !Playground Series/Season 6/Episode 11 - Predicting Credit Card Fraud/models/.gitkeep
 Playground Series/Season 6/Episode 11 - Predicting Credit Card Fraud/notebook/catboost_info/
+
+# Season 6 - Episode 12 - Predicting Employee Attrition
+Playground Series/Season 6/Episode 12 - Predicting Employee Attrition/data/*.csv
+Playground Series/Season 6/Episode 12 - Predicting Employee Attrition/data/original/
+Playground Series/Season 6/Episode 12 - Predicting Employee Attrition/submissions/*.csv
+Playground Series/Season 6/Episode 12 - Predicting Employee Attrition/models/*
+!Playground Series/Season 6/Episode 12 - Predicting Employee Attrition/models/.gitkeep
+Playground Series/Season 6/Episode 12 - Predicting Employee Attrition/notebook/catboost_info/
